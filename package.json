@@ -1,0 +1,46 @@
+{
+  "name": "dsh-claude-bridge-sync",
+  "version": "1.1.0",
+  "description": "Claude Code memory / skills / global-instructions bridge for DeepSeek Harness 0.2.x. Synchronous rewrite of dsh-plugin-claude-bridge 0.1.1, with correct project-path encoding and tiered memory injection.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": {
+      "import": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "claude-code",
+    "memory",
+    "skills",
+    "bridge"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "*",
+    "@deepseek-ai/schemastery": "*"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gehuhu/dsh-claude-bridge-sync.git"
+  },
+  "homepage": "https://github.com/gehuhu/dsh-claude-bridge-sync",
+  "bugs": {
+    "url": "https://github.com/gehuhu/dsh-claude-bridge-sync/issues"
+  }
+}

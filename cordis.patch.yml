@@ -1,0 +1,13 @@
+# Claude Code → DeepSeek Harness bridge (synchronous build).
+# Injects Claude Code's memory, skills, and global CLAUDE.md into the dsh
+# system prompt. Reads ~/.claude directly — no copying, no symlinks.
+- insert:
+    - id: claude-bridge-sync
+      name: dsh-claude-bridge-sync
+      inject: []
+      config:
+        maxMemoryBytes: 16384
+        maxSkills: 30
+        enableMemory: true
+        enableSkills: true
+        enableGlobalInstructions: true
